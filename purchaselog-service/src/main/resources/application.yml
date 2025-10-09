@@ -1,0 +1,17 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: purchaselog-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/purchaselog_db?useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: H18V11@2003
+  jpa:
+    hibernate:
+      ddl-auto: update
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
